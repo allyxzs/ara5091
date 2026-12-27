@@ -1,0 +1,33 @@
+{
+ "n": 5091,
+ "name": "Animated Pixel Art Organizer",
+ "function": "animated pixel art organizer with cards, collections, records and shared responsibilities",
+ "palette": "#fb8500",
+ "layout": "strip",
+ "port": 50910,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  9.0
+ ],
+ "result": [
+  24.0,
+  2.67,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (pixel animations)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 30 h20 v20 H30 Z M50 50 h20 v20 H50 Z M70 30 h20 v20 H70 Z M30 70 h20 v20 H30 Z M70 70 h20 v20 H70 Z\" fill=\"#fb8500\" opacity=\"0.75\"/><path d=\"M50 30 h20 v20 H50 Z M30 50 h20 v20 H30 Z M70 50 h20 v20 H70 Z M50 70 h20 v20 H50 Z\" fill=\"none\" stroke=\"#fb8500\" stroke-width=\"4\"/></svg>"
+}
